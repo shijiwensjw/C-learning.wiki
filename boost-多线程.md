@@ -21,7 +21,5 @@
 ## 教程示例
 1. [http://www.linuxidc.com/Linux/2011-07/39215p10.htm](http://www.linuxidc.com/Linux/2011-07/39215p10.htm)
 2. [http://www.linuxidc.com/Linux/2011-07/39215p11.htm](http://www.linuxidc.com/Linux/2011-07/39215p11.htm)
-***
-水电费
-***
+
 
