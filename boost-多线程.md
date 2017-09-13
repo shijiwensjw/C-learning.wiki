@@ -10,6 +10,10 @@
 `   mutex.lock(); `  
 `   //共享数据处理、修改操作 `  
 `   mutex.unlock(); `
+5. 获取和释放互斥体是一个典型的模式，是由Boost.Thread通过不同的数据类型支持。 例如，不直接地调用 lock() 和 unlock()，使用 
+   boost::lock_guard 类也是可以的。  
+   `boost::lock_guard<boost::mutex> lock(mutex);`  
+   `//共享数据处理、修改操作`
 
 ## 编译方法
    `g++ thread_01.cpp -o thread_01 -lboost_thread -lboost_system`
