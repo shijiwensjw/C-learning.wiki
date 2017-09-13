@@ -7,9 +7,9 @@
 2. sleep()可以在预计的一段时间或一个特定的时间点后才让线程继续执行
 3. 一个线程对象上调用 interrupt() 会中断相应的线程
 4. mutex()基本用法:
-`  mutex.lock();   <br>
-   //共享数据处理、修改操作   <br>
-   mutex.unlock(); ` <br>
+`  mutex.lock();   </br>
+   //共享数据处理、修改操作   </br>
+   mutex.unlock(); ` </br>
 
 ## 编译方法
    `g++ thread_01.cpp -o thread_01 -lboost_thread -lboost_system`
